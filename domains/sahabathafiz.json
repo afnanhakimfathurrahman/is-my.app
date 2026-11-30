@@ -2,11 +2,5 @@
   "$schema": "../schema/domain.schema.json",
   "owner": { "github": "afnanhakimfathurrahman" },
   "description": "Petualangan Hafiz Kecil - game edukasi hafalan Juz 30",
-  "deploy": {
-    "repo": "afnanhakimfathurrahman/hafidz",
-    "branch": "main",
-    "build": "npm ci && npm run build",
-    "output": "dist",
-    "node": "22"
-  }
+  "records": { "CNAME": "afnanhakimfathurrahman.github.io" }
 }
